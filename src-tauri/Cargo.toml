@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "IRIG 106 Chapter 10 file visualization and analysis tool"
 authors = ["Joey"]
 edition = "2021"
-rust-version = "1.90"
+rust-version = "1.94"
 license = "MIT OR Apache-2.0"
 
 [lib]
@@ -12,12 +12,12 @@ name = "irig106_studio_lib"
 crate-type = ["lib", "cdylib", "staticlib"]
 
 [build-dependencies]
-tauri-build = { version = "2", features = [] }
+tauri-build = { version = "2.8.0", features = [] }
 
 [dependencies]
-tauri = { version = "2.12.5", features = [] }
-tauri-plugin-dialog = "2.8.4"
-tauri-plugin-fs = "2.7.1"
+tauri = { version = "2.13.0", features = [] }
+tauri-plugin-dialog = "2.9.0"
+tauri-plugin-fs = "2.8.0"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
@@ -29,4 +29,4 @@ irig106-studio-core = { version = "0.1.0", path = "../crates/irig106-studio-core
 # irig106-tmats = { path = "../../irig106-tmats" }
 
 [dev-dependencies]
-tauri = { version = "2.12.5", features = ["test"] }
+tauri = { version = "2.13.0", features = ["test"] }
